@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 380" width="310" height="380" font-family="Segoe UI, sans-serif">
+
+  <!-- card background -->
+  <rect x="0" y="0" width="310" height="380" rx="10" fill="white" stroke="#e0e0e0" stroke-width="1"/>
+
+  <!-- title -->
+  <text x="155" y="52" text-anchor="middle" font-size="20" font-weight="800" fill="#1a2a3a" letter-spacing="0.8">CITAS MEDICAL</text>
+
+  <!-- subtitle -->
+  <text x="155" y="76" text-anchor="middle" font-size="13" fill="#555555">Inicio de sesión</text>
+
+  <!-- label correo -->
+  <text x="24" y="108" font-size="12.5" fill="#333333" font-weight="500">Correo:</text>
+
+  <!-- input correo (active, blue border) -->
+  <rect x="24" y="116" width="262" height="34" rx="5" fill="white" stroke="#2a6fd4" stroke-width="1.5"/>
+  <text x="34" y="138" font-size="13" fill="#222222">usuario4@gmail.com</text>
+
+  <!-- label contraseña -->
+  <text x="24" y="174" font-size="12.5" fill="#333333" font-weight="500">Contraseña:</text>
+
+  <!-- input contraseña (inactive, gray) -->
+  <rect x="24" y="182" width="262" height="34" rx="5" fill="#f2f5f8" stroke="#cccccc" stroke-width="1"/>
+  <text x="34" y="204" font-size="15" fill="#555555" letter-spacing="3">••••••••</text>
+
+  <!-- button -->
+  <rect x="24" y="232" width="262" height="38" rx="6" fill="#1a6fd4"/>
+  <text x="155" y="257" text-anchor="middle" font-size="14" font-weight="600" fill="white">Iniciar sesión</text>
+
+  <!-- register link -->
+  <text x="155" y="300" text-anchor="middle" font-size="12.5" fill="#1a6fd4">¿No tienes cuenta?</text>
+
+</svg>

@@ -1,0 +1,80 @@
+
+<div style="min-height:520px;border-radius:var(--border-radius-lg);overflow:hidden;position:relative;display:flex;align-items:stretch;">
+
+  <div style="position:absolute;inset:0;z-index:0;">
+    <div style="width:100%;height:100%;background:#c8dde8;"></div>
+    <div style="position:absolute;right:0;top:0;width:62%;height:100%;background:#d8e8f0;clip-path:ellipse(80% 100% at 60% 50%);"></div>
+  </div>
+
+  <div style="position:absolute;right:0;top:0;width:58%;height:100%;z-index:1;overflow:hidden;border-radius:0 var(--border-radius-lg) var(--border-radius-lg) 0;">
+    <svg viewBox="0 0 400 520" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <rect width="400" height="520" fill="#c5d8e5"/>
+      <ellipse cx="200" cy="260" rx="190" ry="260" fill="#ddeaf2"/>
+      <g transform="translate(180,100)">
+        <rect x="-6" y="-60" width="12" height="120" rx="6" fill="#2a5a8a"/>
+        <rect x="-60" y="-6" width="120" height="12" rx="6" fill="#2a5a8a"/>
+      </g>
+      <ellipse cx="340" cy="480" rx="80" ry="80" fill="#b8cfe0" opacity="0.6"/>
+      <ellipse cx="60" cy="440" rx="50" ry="50" fill="#b8d4e8" opacity="0.4"/>
+      <text x="200" y="310" text-anchor="middle" font-size="80" font-family="serif" fill="#3a6a9a" opacity="0.12">+</text>
+      <circle cx="320" cy="120" r="40" fill="none" stroke="#3a7ab0" stroke-width="1" opacity="0.3"/>
+      <circle cx="320" cy="120" r="25" fill="none" stroke="#3a7ab0" stroke-width="0.8" opacity="0.3"/>
+    </svg>
+
+    <div style="position:absolute;top:0;left:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;padding:2rem;box-sizing:border-box;">
+      <svg viewBox="0 0 220 260" width="55%" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="110" cy="130" rx="105" ry="125" fill="#e8f0f5" opacity="0.5"/>
+        <rect x="65" y="30" width="90" height="110" rx="8" fill="#f0f5f8"/>
+        <rect x="75" y="40" width="70" height="90" rx="4" fill="#e0ecf5"/>
+        <line x1="90" y1="60" x2="130" y2="60" stroke="#3a7ab0" stroke-width="3" stroke-linecap="round"/>
+        <line x1="110" y1="42" x2="110" y2="78" stroke="#3a7ab0" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="110" cy="105" rx="22" ry="22" fill="none" stroke="#5a8aaa" stroke-width="2.5"/>
+        <line x1="88" y1="105" x2="132" y2="105" stroke="#5a8aaa" stroke-width="1.5"/>
+        <circle cx="110" cy="105" r="8" fill="#3a7ab0" opacity="0.4"/>
+        <rect x="55" y="148" width="110" height="18" rx="9" fill="#dce8f0"/>
+        <rect x="55" y="172" width="110" height="18" rx="9" fill="#cce0ee"/>
+        <rect x="70" y="200" width="80" height="14" rx="7" fill="#3a7ab0" opacity="0.6"/>
+        <ellipse cx="110" cy="235" rx="50" ry="10" fill="#b8cfe0" opacity="0.4"/>
+      </svg>
+    </div>
+  </div>
+
+  <div style="position:relative;z-index:2;display:flex;align-items:center;justify-content:center;width:100%;padding:2.5rem;">
+    <div style="background:rgba(255,255,255,0.97);border-radius:12px;padding:2.2rem 2rem;width:300px;margin-left:0;box-shadow:0 2px 16px rgba(40,80,120,0.10);">
+
+      <div style="text-align:center;margin-bottom:1.4rem;">
+        <h1 style="font-size:22px;font-weight:700;color:#1a2a3a;letter-spacing:0.5px;margin:0 0 0.6rem;font-family:var(--font-sans);">CITAS MEDICAL</h1>
+        <p style="font-size:13px;color:#444;margin:0;font-weight:400;">Inicio de sesión</p>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:14px;">
+
+        <div>
+          <label style="display:block;font-size:12px;color:#333;margin-bottom:5px;font-weight:400;">Correo:</label>
+          <input type="email" value="usuario4@gmail.com" readonly
+            style="width:100%;padding:8px 10px;font-size:13px;border:1.5px solid #3a7ab0;border-radius:5px;background:#fff;color:#222;box-sizing:border-box;outline:none;">
+        </div>
+
+        <div>
+          <label style="display:block;font-size:12px;color:#333;margin-bottom:5px;font-weight:400;">Contraseña:</label>
+          <input type="password" value="password" readonly
+            style="width:100%;padding:8px 10px;font-size:13px;border:1px solid #ccc;border-radius:5px;background:#f2f5f8;color:#222;box-sizing:border-box;outline:none;">
+        </div>
+
+        <button
+          onmouseover="this.style.background='#1558a0'"
+          onmouseout="this.style.background='#1a6fd4'"
+          onclick="this.textContent='Cargando…'"
+          style="width:100%;padding:10px;font-size:14px;font-weight:500;color:white;background:#1a6fd4;border:none;border-radius:6px;cursor:pointer;margin-top:2px;">
+          Iniciar sesión
+        </button>
+
+        <div style="text-align:center;padding-top:2px;">
+          <a href="#" style="font-size:12px;color:#1a6fd4;text-decoration:none;font-weight:400;">¿No tienes cuenta?</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="180"
+     height="110"
+     viewBox="0 0 180 110">
+
+  <!-- Fondo -->
+  <rect width="180" height="110" fill="#0d1117"/>
+
+  <!-- Panel izquierdo -->
+  <rect x="0" y="0" width="42" height="110" fill="#111827"/>
+
+  <!-- Separador -->
+  <line x1="42" y1="0" x2="42" y2="110"
+        stroke="#2d3748"
+        stroke-width="1"/>
+
+  <!-- Texto panel izquierdo -->
+  <text x="6" y="12"
+        fill="#ffffff"
+        font-size="5"
+        font-family="Arial">
+    welcome.blade.php
+  </text>
+
+  <text x="6" y="28"
+        fill="#f87171"
+        font-size="5"
+        font-family="Arial">
+    routes
+  </text>
+
+  <text x="10" y="40"
+        fill="#d1d5db"
+        font-size="4"
+        font-family="Arial">
+    api.php
+  </text>
+
+  <text x="10" y="52"
+        fill="#d1d5db"
+        font-size="4"
+        font-family="Arial">
+    web.php
+  </text>
+
+  <!-- Terminal -->
+  <text x="46" y="12"
+        fill="#ffffff"
+        font-size="4"
+        font-family="Consolas">
+    PS C:\xampp\htdocs\sistema
+  </text>
+
+  <text x="145" y="12"
+        fill="#facc15"
+        font-size="4"
+        font-family="Consolas">
+    npm.cmd
+  </text>
+
+  <text x="164" y="12"
+        fill="#ffffff"
+        font-size="4"
+        font-family="Consolas">
+    run dev
+  </text>
+
+  <text x="50" y="34"
+        fill="#22c55e"
+        font-size="6"
+        font-family="Consolas"
+        font-weight="bold">
+    VITE v4.5.3
+  </text>
+
+  <text x="50" y="48"
+        fill="#38bdf8"
+        font-size="5"
+        font-family="Consolas">
+    http://localhost:5174/
+  </text>
+
+  <text x="50" y="68"
+        fill="#ef4444"
+        font-size="6"
+        font-family="Consolas"
+        font-weight="bold">
+    LARAVEL
+  </text>
+
+  <text x="92" y="68"
+        fill="#d1d5db"
+        font-size="5"
+        font-family="Consolas">
+    plugin v0.7.8
+  </text>
+
+  <text x="50" y="88"
+        fill="#38bdf8"
+        font-size="5"
+        font-family="Consolas">
+    APP_URL: http://localhost
+  </text>
+
+</svg>
